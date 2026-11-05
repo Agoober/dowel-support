@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Frequently asked questions
+    url: https://agoober.github.io/dowel-support/support.html
+    about: Answers to common questions about scanning, measuring, exports and the unlock.
+  - name: Privacy policy
+    url: https://agoober.github.io/dowel-support/privacy.html
+    about: How Dowel handles your data (it doesn't collect any).

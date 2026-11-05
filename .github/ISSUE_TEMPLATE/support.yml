@@ -1,0 +1,32 @@
+name: Get help
+description: Ask a question or report a problem with Dowel.
+title: "[Help] "
+labels: ["support"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reaching out! **This request is public**: please don't include personal information or scans and photos of your home.
+        Check the [FAQ](https://agoober.github.io/dowel-support/support.html) first; your answer may already be there.
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you need help with?
+      description: For a problem, include what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce (for problems)
+  - type: input
+    id: device
+    attributes:
+      label: Device and iOS version
+      placeholder: "iPhone 15 Pro, iOS 26.2"
+  - type: input
+    id: app-version
+    attributes:
+      label: Dowel version
+      description: Settings > About > Version
+      placeholder: "1.0"
